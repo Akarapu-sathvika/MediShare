@@ -141,13 +141,136 @@ Test the following workflows:
 
 ## AI Development Experience
 
-This section should document actual use of the Code0 VS Code extension.
+### Overview
 
-For each activity, include:
-- Development task
-- How Code0 assisted
-- What was independently verified
-- Final outcome
+MediShare was developed as a MERN-stack application for the
+Frigga Cloud Labs Software Developer Intern technical assessment.
+
+AI-assisted development guidance was used during frontend
+integration, backend API development, MongoDB connectivity,
+debugging, and project documentation.
+
+The Code0 VS Code extension was specified as part of the
+assessment requirements. Code0-specific assistance is documented
+below where applicable.
+
+### Activity 1: React Frontend Development
+
+**Development Task:**
+Develop and integrate React components for the Home,
+Registration, Login, and Dashboard pages.
+
+**Development Assistance:**
+Guidance was used to organize React components, configure
+React Router, manage form state using useState, and connect
+registration and login forms to backend API functions.
+
+**Independent Verification:**
+The frontend was started using the Vite development server.
+The application was opened in a browser, and page navigation
+and component rendering were checked.
+
+**Final Outcome:**
+The React frontend was developed and launched successfully.
+Registration, login, and dashboard components were integrated.
+
+### Activity 2: Express Backend API Development
+
+**Development Task:**
+Develop REST APIs for user registration, login,
+and medicine donation management.
+
+**Development Assistance:**
+Guidance supported the separation of backend functionality
+into routes, controllers, models, and middleware.
+
+**Independent Verification:**
+The backend was started using node server.js.
+Errors involving missing controller files, function exports,
+and route configuration were investigated.
+
+**Final Outcome:**
+The Express backend was configured with authentication
+and medicine-management API routes.
+
+### Activity 3: MongoDB Atlas Integration
+
+**Development Task:**
+Connect the MediShare backend to MongoDB Atlas
+using Mongoose.
+
+**Development Assistance:**
+Troubleshooting guidance supported investigation of
+MongoDB connection errors, network access settings,
+DNS resolution, and TLS connection problems.
+
+**Independent Verification:**
+MongoDB Atlas cluster status and IP access settings
+were checked. DNS and TCP connectivity tests were performed.
+
+The backend terminal confirmed:
+
+MongoDB Connected Successfully!
+MediShare server running on port 5000
+
+**Final Outcome:**
+The backend successfully connected to MongoDB Atlas.
+
+### Activity 4: Debugging and Error Resolution
+
+**Development Task:**
+Identify and resolve application errors during development.
+
+**Development Assistance:**
+Guidance was used to investigate React import errors,
+missing Node.js modules, duplicate declarations,
+and incorrect JavaScript function scope.
+
+**Independent Verification:**
+Errors were reviewed in the VS Code terminal.
+Affected files were modified and the application
+was restarted to verify the corrections.
+
+**Final Outcome:**
+Multiple development issues were identified and corrected,
+including the incorrectly nested getMedicines function.
+
+### Activity 5: Project Documentation and GitHub Submission
+
+**Development Task:**
+Prepare the README, application screenshots,
+and public GitHub repository.
+
+**Development Assistance:**
+Guidance supported documentation structure,
+Git commands, screenshot organization,
+and repository preparation.
+
+**Independent Verification:**
+Git commands were executed to stage, commit,
+and push project files.
+
+The screenshot documentation was committed and
+successfully pushed to the main branch.
+
+**Final Outcome:**
+The MediShare repository was updated with project
+documentation and seven application screenshots.
+
+**GitHub Repository:**
+https://github.com/Akarapu-sathvika/MediShare
+
+### Independent Development and Verification
+
+AI-assisted suggestions were reviewed and applied
+during the development process.
+
+The project was tested through VS Code terminal commands,
+browser-based frontend checks, MongoDB Atlas connection
+verification, and Git repository operations.
+
+The application is an educational prototype and requires
+further verification before real-world use.
 
 ## Project Limitations
 
