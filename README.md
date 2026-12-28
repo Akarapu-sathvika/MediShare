@@ -118,14 +118,26 @@ Test the following workflows:
 
 ## Screenshots
 
-Add screenshots of:
-- Home page
-- Registration page
-- Login page
-- Dashboard
-- Donate Medicine
-- Find Medicines
-- My Donations
+### 1. Home Page
+![MediShare Home Page](screenshots/home.png)
+
+### 2. User Registration
+![Registration Page](screenshots/register.png)
+
+### 3. User Login
+![Login Page](screenshots/login.png)
+
+### 4. User Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### 5. Donate Medicine
+![Donate Medicine](screenshots/donate.png)
+
+### 6. Find Medicines
+![Find Medicines](screenshots/find-medicines.png)
+
+### 7. My Donations
+![My Donations](screenshots/my-donations.png)
 
 ## AI Development Experience
 
